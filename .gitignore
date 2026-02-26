@@ -36,6 +36,14 @@ out/
 ### VS Code ###
 .vscode/
 
+# Gradle wrapper и build
+gradle/
+gradlew
+gradlew.bat
+build/
+*.iml
+
+# IDE и системные файлы
 .DS_Store
-*.zip
-https:/
+.idea/
+*.log
