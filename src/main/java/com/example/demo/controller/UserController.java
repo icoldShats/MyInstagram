@@ -9,10 +9,13 @@ import java.util.List;
 @RestController
 @RequestMapping("/users")
 public class UserController {
+
     public final UserRepository userRepository;
+
     public UserController(UserRepository userRepository){
         this.userRepository=userRepository;
     }
+
     @PostMapping
     public User createUser(@RequestBody User user){
         return userRepository.save(user);
